@@ -46,11 +46,9 @@ export default function Home() {
 * JSX: allows me to write HTML like code inside the React component.
 
 ### 11/15
-*I learned how to create interactive buttons using event handlers in Next.js.
+* I learned how to create interactive buttons using event handlers in Next.js.
 
-*I experimented with `onClick`, which allows a function to run when a user clicks a button.
-
-*I learned that functions can be connected to buttons to make webpages interactive.
+* I experimented with `onClick`, which allows a function to run when a user clicks a button.
 
 code shown below:
 
