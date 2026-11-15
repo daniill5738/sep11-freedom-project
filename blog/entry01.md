@@ -35,6 +35,8 @@ Communication is also a key skill because conversations help people understand t
 
 [Next.js Documentation](https://nextjs.org/docs)
 
+
+
 [Next](entry02.md)
 
 [Home](../README.md)
