@@ -30,6 +30,10 @@ Organization has taught me valuable skills by learning how to plan and manage my
 
 Communication is also a key skill because conversations help people understand the different perspectives of what we have in mind into developing this game and gather their ideas to structure our game to be a success. Additionally, being able to share ideas and collaborate with other co-workers will improve your working habits.
 
+# Sources 
+[Next.js Official Website](https://nextjs.org/)
+
+[Next.js Documentation](https://nextjs.org/docs)
 
 [Next](entry02.md)
 
