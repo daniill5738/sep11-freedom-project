@@ -6,7 +6,7 @@
 For my Freedom Project, Ethan and I decided to use more than 1 tool so we decided which tool we wanted to do. I chose Next.js as my tool for web development. Furthermore, I chose this tool because I wanted to learn how to create websites and understand how web applications work. My Freedom Project is a mental awareness 2D RPG game, and I want to explore how Next.js can help develop this game. In addition, I was researching on what Next.js really does and want to become more familiar with the framework and its features.
 
 # EDP
-So to start working with Next.js, the download process honestly was very confusing because I had to download the latest (Node.js)[https://nodejs.org/en/download] then I had to use the terminal to download the files using the command npx create-next-app@latest my-app --yes to generate my project folder. Moreover, I entered the folder using cd my-app and ran npm run dev to start the development server. This allowed me to run my Next.js application locally in my browser.
+So to start working with Next.js, the download process honestly was very confusing because I had to download the latest [Node.js](https://nodejs.org/en/download) then I had to use the terminal to download the files using the command npx create-next-app@latest my-app --yes to generate my project folder. Moreover, I entered the folder using cd my-app and ran npm run dev to start the development server. This allowed me to run my Next.js application locally in my browser.
 
 # Tinkering With the Tool
 ```js
