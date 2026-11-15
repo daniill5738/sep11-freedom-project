@@ -42,8 +42,42 @@ export default function Home() {
   );
 }
 ```
-* {name} and {subject}: displays the variable values inside JSX.
+* {name} and {subject}: displays the variable values inside JSX
 * JSX: allows me to write HTML like code inside the React component.
+
+### 11/15
+*I learned how to create interactive buttons using event handlers in Next.js.
+
+*I experimented with `onClick`, which allows a function to run when a user clicks a button.
+
+*I learned that functions can be connected to buttons to make webpages interactive.
+
+code shown below:
+
+```js
+export default function Home() {
+  function startGame() {
+    alert("Starting a new game!");
+  }
+
+  return (
+    <main>
+      <h1>MY RPG GAME</h1>
+      <button onClick={startGame}>New Game</button>
+    </main>
+  );
+}
+```
+`function startGame()`: creates a function that runs when called.
+
+
+
+`onClick={startGame}`: connects the function to the button.
+
+
+
+`alert()`: displays a message when the button is clicked.
+
 ## Project: **X**
 
 ---
