@@ -78,9 +78,8 @@ export default function Home() {
 
 ### 11/28
 
-- I learned how to use useState in Next.js to store information that can change.
+- I learned how to use `useState` in Next.js to store information that can change.
 - I experimented with making a button that increases a counter every time it is clicked.
-- Unlike a regular variable, state updates the page when its value changes.
   
 Code shown below:
 ```js
@@ -105,11 +104,11 @@ export default function Home() {
 }
 ```
 What I learned from experimenting:
-- useState(0): Creates a state variable that starts at 0.
-- count: Stores the current counter value.
-- setCount(): Updates the counter value.
-- setCount(count + 1): Adds 1 every time the button is clicked.
-- "use client": Allows the component to use interactive features like state and click events.
+- `useState(0)`: Creates a state variable that starts at 0.
+- `count`: Stores the current counter value.
+- `setCount()`: Updates the counter value.
+- `setCount(count + 1)`: Adds 1 every time the button is clicked.
+- `"use client"`: Allows the use of interactive buttons like state and click events.
 
 ## Project: **X**
 
