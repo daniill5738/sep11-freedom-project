@@ -76,6 +76,41 @@ export default function Home() {
 
 `alert()`: displays a message when the button is clicked.
 
+### 11/28
+
+- I learned how to use useState in Next.js to store information that can change.
+- I experimented with making a button that increases a counter every time it is clicked.
+- Unlike a regular variable, state updates the page when its value changes.
+  
+Code shown below:
+```js
+"use client";
+
+import { useState } from "react";
+
+export default function Home() {
+  const [count, setCount] = useState(0);
+
+  function increaseCount() {
+    setCount(count + 1);
+  }
+
+  return (
+    <main>
+      <h1>My Counter</h1>
+      <p>Count: {count}</p>
+      <button onClick={increaseCount}>Click Me</button>
+    </main>
+  );
+}
+```
+What I learned from experimenting:
+- useState(0): Creates a state variable that starts at 0.
+- count: Stores the current counter value.
+- setCount(): Updates the counter value.
+- setCount(count + 1): Adds 1 every time the button is clicked.
+- "use client": Allows the component to use interactive features like state and click events.
+
 ## Project: **X**
 
 ---
