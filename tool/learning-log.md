@@ -136,15 +136,15 @@ export default function Home() {
       <h1>My RPG Characters</h1>
 
       <CharacterCard
-        name="AI Mascot"
-        role="Assistant"
-        mood="Happy"
+        name="Player 1"
+        role="Protagonist"
+        mood="Ego"
       />
 
       <CharacterCard
-        name="Roommate"
-        role="Friend"
-        mood="Tired"
+        name="Player 2"
+        role="Side Character"
+        mood="Happy"
       />
     </main>
   );
