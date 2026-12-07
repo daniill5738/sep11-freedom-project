@@ -110,6 +110,59 @@ What I learned from experimenting:
 - `setCount(count + 1)`: Adds 1 every time the button is clicked.
 - `"use client"`: Allows the use of interactive buttons like state and click events.
 
+### 12/5
+
+- I learned how to create reusable components in Next.js.
+
+- I learned how to use props to send information from one component to another.
+
+- I tinkered with creating character cards that display different character names, roles, and moods.
+
+Code shown below:
+```js
+function CharacterCard({ name, role, mood }) {
+  return (
+    <div>
+      <h2>{name}</h2>
+      <p>Role: {role}</p>
+      <p>Mood: {mood}</p>
+    </div>
+  );
+}
+
+export default function Home() {
+  return (
+    <main>
+      <h1>My RPG Characters</h1>
+
+      <CharacterCard
+        name="AI Mascot"
+        role="Assistant"
+        mood="Happy"
+      />
+
+      <CharacterCard
+        name="Roommate"
+        role="Friend"
+        mood="Tired"
+      />
+    </main>
+  );
+}
+```
+
+What I learned from tinkering.
+
+- `CharacterCard`: Creates a reusable component that displays character information.
+
+- `props`: Allows me to pass information into a component.
+
+- `{ name, role, mood }`: Receives the information passed into the component.
+
+- `<CharacterCard />`: Displays the component using the information provided.
+
+- `{name}, {role}, {mood}`: Displays the values inside the JSX thingy.
+
 ## Project: **X**
 
 ---
