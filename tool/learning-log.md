@@ -163,6 +163,38 @@ What I learned from tinkering.
 
 - `{name}, {role}, {mood}`: Displays the values inside the JSX thingy.
 
+  
+### 12/12
+- I learned how to use `.map()` in Next.js to display multiple items from an array.
+
+- I tinkered with displaying the characters using an array in my 2d type game.
+
+Code shown below:
+```js
+export default function Home() {
+  const characters = ["Player 1", "Player 2", "AI Mascot"];
+
+  return (
+    <main>
+      <h1>RPG Characters</h1>
+      {characters.map((name) => (
+        <p key={name}>{name}</p>
+      ))}
+    </main>
+  );
+}
+```
+
+What I learned from experimenting:
+
+- `.map()`: Goes through an array and displays each item.
+
+- `characters`: Stores the character names.
+
+- `name`: Represents each character.
+
+- `key`: Helps identify each item.
+  
 ## Project: **X**
 
 ---
