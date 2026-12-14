@@ -185,7 +185,7 @@ export default function Home() {
 }
 ```
 
-What I learned from tinkering:
+What I learned from tinkering with Next.js:
 
 - `.map()`: Goes through an array and displays each item.
 
