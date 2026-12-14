@@ -185,7 +185,7 @@ export default function Home() {
 }
 ```
 
-What I learned from experimenting:
+What I learned from tinkering:
 
 - `.map()`: Goes through an array and displays each item.
 
