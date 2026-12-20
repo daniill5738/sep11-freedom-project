@@ -37,11 +37,11 @@ These examples helped me understand how JavaScript and JSX work together when cr
 
 Some of the skills I have been developing while learning Next.js are technical skills and problem-solving.
 
-Problem-Solving
+### Problem-Solving
 
 Learning Next.js has helped me improve my problem-solving skills because I have to understand how different files, folders, and components connect. Sometimes, code does not work the way I expect, so I have to go back, review what I wrote, and figure out what needs to be changed. This has helped me become more patient when working through programming problems.
 
-Technical Skills
+### Technical Skills
 
 I have also been developing my technical skills by learning JavaScript, JSX, routes, and components. These concepts are important because they help me understand how websites and web applications are structured. I can apply what I learn to my Freedom Project by using these skills to create different pages and organize the game's interface.
 
