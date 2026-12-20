@@ -1,11 +1,11 @@
 # Entry 2
 ##### 12/18/26
 
-### Context
+## Context
 
 Since my first blog entry, I know more things about Next.js and how it works. Instead of only learning how to install and run the framework, I have started tinkering more with its features and how they can be used in web development. For my Freedom Project, Ethan and I are developing a 2D RPG with a storyline inspired by games like Undertale and Deltarune. Furthermore, our game focuses on mental health and how stress can build up over time. We want people to know this worldwide issue and to explore different rooms, interact with characters, complete quests, and make choices throughout the story. I want to use the knowledge I gained from Next.js to help develop the game more.
 
-### EDP (Engineering Design Process)
+## EDP (Engineering Design Process)
 
 During the engineering design process, Ethan and I continued planning the different features of our game and dividing the responsibilities between us. We decided to use different tools based on what each of us would be working on. I am responsible for learning Next.js for development and using LibreSprite to create pixel art, while Ethan is using Godot for game development and PocketBase for the backend.
 
@@ -33,7 +33,7 @@ const subject = "SEP";
 
 These examples helped me understand how JavaScript and JSX work together when creating pages. I am still learning how to connect these concepts and use them to build more complex interfaces. Eventually, I want to use these skills to create the main menu and other pages for our game.
 
-### Skills
+## Skills
 
 Some of the skills I have been developing while learning Next.js are technical skills and problem-solving.
 
