@@ -16,7 +16,7 @@ Tinkering With the Tool
 While experimenting with Next.js, I learned more about how routes and components work. Routes allow different pages to be accessed through different URLs, while components allow developers to reuse sections of code instead of rewriting them every time. I also learned about JSX, which allows me to write HTML-like elements inside JavaScript.
 
 For example, I practiced creating a basic component:
-
+```js
 export default function Home() {
   return (
     <main>
@@ -25,12 +25,12 @@ export default function Home() {
     </main>
   );
 }
-
+```
 This code creates a simple page with a heading and paragraph. I also practiced using variables in JavaScript:
-
+```js
 const name = "Daniil";
 const subject = "SEP";
-
+```
 These examples helped me understand how JavaScript and JSX work together when creating pages. I am still learning how to connect these concepts and use them to build more complex interfaces. Eventually, I want to use these skills to create the main menu and other pages for our game.
 
 ## Skills
