@@ -3,59 +3,48 @@
 
 ### Context
 
-For my Freedom Project, my partner and I are developing a 2D RPG with an original storyline inspired by games like Undertale and Deltarune. Our game focuses on mental health and how stress builds up over time. Players will be able to explore different rooms, complete quests, interact with characters, and make choices throughout the story.
+Since my first blog entry, I know more things about Next.js and how it works. Instead of only learning how to install and run the framework, I have started tinkering more with its features and how they can be used in web development. For my Freedom Project, Ethan and I are developing a 2D RPG with a storyline inspired by games like Undertale and Deltarune. Furthermore, our game focuses on mental health and how stress can build up over time. We want people to know this worldwide issue and to explore different rooms, interact with characters, complete quests, and make choices throughout the story. I want to use the knowledge I gained from Next.js to help develop the game more.
 
-We also want to experiment with AI by allowing the main character to be controlled by either the player or AI. Some choices may also be randomly selected by AI. My main tools for this project are Next.js for development and LibreSprite for creating pixel art. My partner is using Godot and PocketBase.
+### EDP (Engineering Design Process)
 
-### Engineering Design Process (EDP)
+During the engineering design process, Ethan and I continued planning the different features of our game and dividing the responsibilities between us. We decided to use different tools based on what each of us would be working on. I am responsible for learning Next.js for development and using LibreSprite to create pixel art, while Ethan is using Godot for game development and PocketBase for the backend.
 
-During the planning stage, my partner and I discussed the main idea and features of our game. We decided that the setting would be an apartment with multiple rooms, characters, and quests. We also discussed the game's color scheme and how different colors could represent symbolic meanings.
+We also discussed the main features we want to include, such as an apartment setting, multiple rooms, a roommate character, and different quests. One of our main goals is to include a main menu with three options: New Game, Continue, and Settings. This gives us a starting point for organizing the game's features before developing the rest of the project.
 
-We divided the responsibilities based on the tools we are using. I will focus on Next.js and creating pixel art, while my partner will work with Godot and PocketBase.
+Tinkering With the Tool
 
-Our next step is to start building the basic structure of the game. We want to begin with the main menu, which will include options like New Game, Continue, and Settings.
+While experimenting with Next.js, I learned more about how routes and components work. Routes allow different pages to be accessed through different URLs, while components allow developers to reuse sections of code instead of rewriting them every time. I also learned about JSX, which allows me to write HTML-like elements inside JavaScript.
 
-3. Tinkering with My Tool
-
-I have been experimenting with Next.js to understand how it works and how I can use it for my project. I learned that Next.js is a framework based on React that helps developers build websites and web applications.
-
-I practiced creating a project, organizing files and folders, and learning how different files connect to each other. I also learned about routes, which allow different pages to have their own URLs, and components, which are reusable parts of a website.
-
-One example of a basic component I practiced creating is:
+For example, I practiced creating a basic component:
 
 export default function Home() {
   return (
     <main>
       <h1>Welcome to My Game</h1>
+      <p>Start your adventure.</p>
     </main>
   );
 }
 
-I also learned how to start a Next.js project using the terminal:
+This code creates a simple page with a heading and paragraph. I also practiced using variables in JavaScript:
 
-npx create-next-app@latest my-app --yes
-cd my-app
-npm run dev
+const name = "Daniil";
+const subject = "SEP";
 
-This helped me understand how to set up and run my own project instead of only writing individual pieces of code.
+These examples helped me understand how JavaScript and JSX work together when creating pages. I am still learning how to connect these concepts and use them to build more complex interfaces. Eventually, I want to use these skills to create the main menu and other pages for our game.
 
 ### Skills
 
-Throughout my learning process, I have been developing several skills that will help me with my Freedom Project.
+Some of the skills I have been developing while learning Next.js are technical skills and problem-solving.
 
-JavaScript: Understanding variables, functions, and basic programming concepts.
+Problem-Solving
 
-JSX: Writing HTML-like code inside JavaScript to create website content.
+Learning Next.js has helped me improve my problem-solving skills because I have to understand how different files, folders, and components connect. Sometimes, code does not work the way I expect, so I have to go back, review what I wrote, and figure out what needs to be changed. This has helped me become more patient when working through programming problems.
 
-Next.js: Learning how to organize projects, create routes, and build reusable components.
+Technical Skills
 
-Problem-solving: Figuring out errors and understanding how different files and components work together.
+I have also been developing my technical skills by learning JavaScript, JSX, routes, and components. These concepts are important because they help me understand how websites and web applications are structured. I can apply what I learn to my Freedom Project by using these skills to create different pages and organize the game's interface.
 
-Pixel Art: Learning to use LibreSprite to create characters and environments for our game.
-
-Planning and teamwork: Dividing responsibilities and communicating with my partner about the project's progress.
-
-During winter break, I want to apply what I have learned by creating a basic main menu for our game with New Game, Continue, and Settings options. I also want to continue working on pixel art for the main character and apartment environment.
 [Previous](entry01.md) | [Next](entry03.md)
 
 [Home](../README.md)
