@@ -35,15 +35,14 @@ These examples helped me understand how JavaScript and JSX work together when cr
 
 ## Skills
 
-Some of the skills I have been developing while learning Next.js are technical skills and problem solving.
+Some of the skills I have been developing while learning Next.js are collaboration and problem decomposition.
 
-### Problem Solving
+### Collaboration
 
-Learning Next.js has helped me improve my problem-solving skills because I have to understand how different files, folders, and components connect. Sometimes, code does not work the way I expect, so I have to go back, review what I wrote, and figure out what needs to be changed. This has helped me become more patient when working through programming problems.
+Collaboration is important because Ethan and I are working together to develop our game. Since we are using different tools, we have to divide responsibilities and communicate with each other. For example, I am focusing on Next.js and LibreSprite, while Ethan is working with Godot and PocketBase. We need to collaborate in order for our game to succeed.
+### Problem Decomposition
 
-### Technical Skills
-
-I have also been developing my technical skills by learning JavaScript, JSX, routes, and components. These concepts are important because they help me understand how websites and web applications are structured. I can apply what I learn to my Freedom Project by using these skills to create different pages and organize the game's interface.
+Problem decomposition means breaking a larger task into smaller things. I use this skill when learning Next.js because there are many different concepts to understand. Instead of trying to learn everything at once, I focus on learning about Next.js step by step and  understanding each concept before combining them to make our game. This also helps with our game because we can work on individual features, such as the main menu and different pages, before putting everything together.
 
 [Previous](entry01.md) | [Next](entry03.md)
 
