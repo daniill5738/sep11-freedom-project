@@ -7,15 +7,15 @@ Since my first blog entry, I know more things about Next.js and how it works. In
 
 ## EDP (Engineering Design Process)
 
-During the engineering design process, Ethan and I continued planning the different features of our game and dividing the responsibilities between us. We decided to use different tools based on what each of us would be working on. I am responsible for learning Next.js for development and using LibreSprite to create pixel art, while Ethan is using Godot for game development and PocketBase for the backend.
+During the engineering design process, Ethan and I continued planning our game and dividing the responsibilities. Additionally, we decided to use different tools based on what each of us would be working on. I am responsible for learning Next.js for development and using LibreSprite to create pixel art for our character designs, while Ethan is using Godot for game development and PocketBase for the backend.
 
-We also discussed the main features we want to include, such as an apartment setting, multiple rooms, a roommate character, and different quests. One of our main goals is to include a main menu with three options: New Game, Continue, and Settings. This gives us a starting point for organizing the game's features before developing the rest of the project.
+We also discussed the main features we want to include, such as an apartment setting, multiple rooms, a roommate character, and different quests. One of our main goals is to include a main menu (GUI) with three options, New Game, Continue, and Settings. This gives us a MVP starting point for the game's features before developing the rest of the project.
 
-Tinkering With the Tool
+## Tinkering With the Tool
 
-While experimenting with Next.js, I learned more about how routes and components work. Routes allow different pages to be accessed through different URLs, while components allow developers to reuse sections of code instead of rewriting them every time. I also learned about JSX, which allows me to write HTML-like elements inside JavaScript.
+While tinkering with Next.js, I learned more about how components work and routes aswell. Routes allow different pages to be accessed through URLs, while components allow developers to reuse the sections of code. I also learned about JSX, which allows me to write HTML elements inside JavaScript.
 
-For example, I practiced creating a basic component:
+For example, I practiced making a component:
 ```js
 export default function Home() {
   return (
@@ -35,9 +35,9 @@ These examples helped me understand how JavaScript and JSX work together when cr
 
 ## Skills
 
-Some of the skills I have been developing while learning Next.js are technical skills and problem-solving.
+Some of the skills I have been developing while learning Next.js are technical skills and problem solving.
 
-### Problem-Solving
+### Problem Solving
 
 Learning Next.js has helped me improve my problem-solving skills because I have to understand how different files, folders, and components connect. Sometimes, code does not work the way I expect, so I have to go back, review what I wrote, and figure out what needs to be changed. This has helped me become more patient when working through programming problems.
 
